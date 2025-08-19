@@ -1,0 +1,45 @@
+{
+  "name": "@your-username/mysql-mcp",
+  "version": "1.0.0",
+  "description": "MySQL MCP Server - Model Context Protocol server for readonly MySQL database operations in Claude Desktop",
+  "main": "server.js",
+  "type": "module",
+  "bin": {
+    "mysql-mcp": "server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "mysql",
+    "database",
+    "ai",
+    "claude",
+    "claude-desktop",
+    "model-context-protocol",
+    "sql",
+    "readonly"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/mysql-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/mysql-mcp/issues"
+  },
+  "homepage": "https://github.com/your-username/mysql-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.3",
+    "mysql2": "^3.14.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
